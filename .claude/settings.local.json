@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(curl -X POST http://localhost:3001/api/validate -H 'Content-Type: application/json' -d '{\"\"\"\"title\"\"\"\":\"\"\"\"AI Food Delivery App\"\"\"\",\"\"\"\"summary\"\"\"\":\"\"\"\"An AI-powered food delivery app that predicts what you want to eat\"\"\"\",\"\"\"\"targetMarket\"\"\"\":\"\"\"\"Urban professionals\"\"\"\",\"\"\"\"businessModel\"\"\"\":\"\"\"\"Subscription based\"\"\"\"}')",
+      "Bash(pkill -f \"node.*index.js\")"
+    ]
+  }
+}

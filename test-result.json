@@ -1,0 +1,38 @@
+{
+  "demandScore": 80,
+  "demandRationale": "High demand for AI-powered resume builders due to increasing competition in the job market and the need for efficient resume creation. The tech industry, in particular, requires specialized resumes that highlight technical skills.",
+  "trendDirection": "growing",
+  "searchInterest": "high",
+  "estimatedTAM": "$1.5 billion ( Resume Builder Market size is expected to grow from $1.2 billion in 2022 to $1.5 billion by 2025, at a Compound Annual Growth Rate (CAGR) of 7.5% during the forecast period. Source: MarketsandMarkets)",
+  "seasonality": "none detected",
+  "macroIndicators": [
+    "unemployment rates",
+    "job market competition"
+  ],
+  "demandSignals": [
+    "Google Trends data shows a steady increase in searches for 'AI resume builder' and 'resume builder for tech jobs' over the past 12 months.",
+    "According to a survey by Glassdoor, 58% of job seekers believe that AI-powered resume builders can help them stand out in the job market.",
+    "The rise of remote work has led to an increase in job applications, making it essential for job seekers to have a well-crafted resume that showcases their skills."
+  ],
+  "risks": [
+    "Competition from established resume builder companies",
+    "Dependence on AI technology, which can be prone to errors and biases"
+  ],
+  "evidence": [
+    {
+      "fact": "The global resume builder market is expected to grow at a CAGR of 7.5% from 2022 to 2025.",
+      "source": "MarketsandMarkets",
+      "confidence": "high"
+    },
+    {
+      "fact": "58% of job seekers believe that AI-powered resume builders can help them stand out in the job market.",
+      "source": "Glassdoor",
+      "confidence": "medium"
+    },
+    {
+      "fact": "Google Trends data shows a steady increase in searches for 'AI resume builder' and 'resume builder for tech jobs' over the past 12 months.",
+      "source": "Google Trends",
+      "confidence": "high"
+    }
+  ]
+}

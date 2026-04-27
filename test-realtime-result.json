@@ -1,0 +1,46 @@
+{
+  "searchResults": {
+    "market": 8,
+    "competitor": 8
+  },
+  "marketAnalysis": {
+    "demandScore": 85,
+    "demandRationale": "The resume builder market is expected to grow at a CAGR of 7.5% from 2025 to 2029, reaching a projected value of $11.95 billion by 2029, driven by factors such as growing utilization of video resumes and multimedia integration, increasing shift towards remote and hybrid work models, and advancements in Artificial Intelligence (AI) leading to the optimization of resumes. — SOURCE: Resume Builder Market Report 2025: Size, Trends, And Growth Insights For Global Expansion | The World Education Report",
+    "trendDirection": "growing",
+    "searchInterest": "high",
+    "estimatedTAM": "$1 billion+ (including adjacent tools such as cover letters and interview prep) — SOURCE: Resume Builder Market Analysis 2025: Size, Trends & Opportunity | Local AI Master",
+    "seasonality": "none detected",
+    "macroIndicators": [
+      "The number of job postings mentioning AI has reached new heights, with a 134% increase above February 2020 levels, despite remaining below their early 2022 peak. — SOURCE: January 2026 US Labor Market Update: Jobs Mentioning AI Are ...",
+      "The AI recruitment market size is anticipated to cross USD 1.39 billion by 2035, growing at more than 7% CAGR during the forecast period i.e., between 2026-2035. — SOURCE: AI Recruitment Market Size & Share, Growth Analysis 2035"
+    ],
+    "demandSignals": [
+      "The share of postings that mention AI has reached new heights, even as growth in the total pool of jobs stagnates. — SOURCE: January 2026 US Labor Market Update: Jobs Mentioning AI Are ...",
+      "AI-powered resume builders are becoming increasingly popular, with 80%+ of resume builders expected to have AI as core functionality by 2027. — SOURCE: Resume Builder Market Analysis 2025: Size, Trends & Opportunity | Local AI Master",
+      "The global resume builder market is valued at approximately $470 million in 2025, growing at 8% CAGR. — SOURCE: Resume Builder Market Analysis 2025: Size, Trends & Opportunity | Local AI Master"
+    ],
+    "risks": [
+      "Data privacy concerns and high initial costs may hinder the adoption of AI-powered resume builders.",
+      "The market is fragmented with no single dominant player holding more than 15% share, which may lead to increased competition."
+    ],
+    "dataSourceUsed": "real-time-web",
+    "evidence": [
+      {
+        "fact": "The resume builder market is expected to grow at a CAGR of 7.5% from 2025 to 2029.",
+        "source": "Resume Builder Market Report 2025: Size, Trends, And Growth Insights For Global Expansion | The World Education Report",
+        "confidence": "high"
+      },
+      {
+        "fact": "The global resume builder market is valued at approximately $470 million in 2025, growing at 8% CAGR.",
+        "source": "Resume Builder Market Analysis 2025: Size, Trends & Opportunity | Local AI Master",
+        "confidence": "high"
+      },
+      {
+        "fact": "AI-powered resume builders are becoming increasingly popular, with 80%+ of resume builders expected to have AI as core functionality by 2027.",
+        "source": "Resume Builder Market Analysis 2025: Size, Trends & Opportunity | Local AI Master",
+        "confidence": "high"
+      }
+    ]
+  },
+  "isRealTime": true
+}
